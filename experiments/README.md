@@ -1,6 +1,6 @@
 # 재현성·탐지율 미니 실험
 
-[← README](../README_kr.md) · 결정의 이유: [ADR 0002](../docs/adr/0002-code-checks-over-prompt-rules.md), [ADR 0003](../docs/adr/0003-no-fixed-fewshot-majority-vote.md), [ADR 0007](../docs/adr/0007-eval-set-from-user-translations.md)
+[← README](../README_KR.md) · 결정의 이유: [ADR 0002](../docs/adr/0002-code-checks-over-prompt-rules.md), [ADR 0003](../docs/adr/0003-no-fixed-fewshot-majority-vote.md), [ADR 0007](../docs/adr/0007-eval-set-from-user-translations.md)
 
 LLM 이 하는 오류 판단 자체가 측정이므로, 그 판단이 **같은 입력에 같은 결과를 내는가(재현성)** 와 **심은 오류를 잡는가(탐지율)** 를 잰다. 이 문서는 지금까지의 결과 전체다. README 에는 요약만 있다.
 

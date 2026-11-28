@@ -1,8 +1,8 @@
-<!-- 원본: README_kr.md (한국어판이 원본, 영·일은 번역) · 동기화: 2026-10-31 -->
+<!-- 원본: README_KR.md (한국어판이 원본, 영·일은 번역) · 동기화: 2026-10-31 -->
 
 # PragmaticsKR2JP — 한국어 화자를 위한 일본어 작문 코치
 
-[English](README.md) · [한국어](README_kr.md) · [日本語](README_jp.md)
+[English](README.md) · [한국어](README_KR.md) · [日本語](README_JP.md)
 
 [![tests](https://github.com/fairyofdata/PragmaticsKR2JP/actions/workflows/tests.yml/badge.svg)](https://github.com/fairyofdata/PragmaticsKR2JP/actions/workflows/tests.yml)
 

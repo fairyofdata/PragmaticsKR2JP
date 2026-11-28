@@ -1,8 +1,8 @@
-<!-- Source: README_kr.md (Korean is the source; English and Japanese are translations) · synced 2026-10-31 -->
+<!-- Source: README_KR.md (Korean is the source; English and Japanese are translations) · synced 2026-10-31 -->
 
 # PragmaticsKR2JP — a Japanese writing coach for Korean speakers
 
-[English](README.md) · [한국어](README_kr.md) · [日本語](README_jp.md)
+[English](README.md) · [한국어](README_KR.md) · [日本語](README_JP.md)
 
 [![tests](https://github.com/fairyofdata/PragmaticsKR2JP/actions/workflows/tests.yml/badge.svg)](https://github.com/fairyofdata/PragmaticsKR2JP/actions/workflows/tests.yml)
 
